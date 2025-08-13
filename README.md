@@ -3,6 +3,10 @@
 ![](https://badge.mcpx.dev?type=server 'MCP Server')
 [![smithery badge](https://smithery.ai/badge/@abhijeetka/mcp-k8s-server)](https://smithery.ai/server/@abhijeetka/mcp-k8s-server)
 
+<a href="https://glama.ai/mcp/servers/@abhijeetka/mcp-k8s-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@abhijeetka/mcp-k8s-server/badge" alt="Kubernetes Server MCP server" />
+</a>
+
 This is an MCP (Model Context Protocol) server for Kubernetes that provides control over Kubernetes clusters through interactions with LLMs.
 
 ## Overview
